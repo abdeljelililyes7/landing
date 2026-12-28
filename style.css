@@ -43,11 +43,38 @@ nav a:hover {
 
 
 .hero {
-  background-color: #333;
+  background-image: url(https://alumir.fr/wp-content/uploads/2023/07/vitrine-de-magasin-paris.png);
   color: #fff;
   text-align: center;
-  padding: 80px 20px;
+  padding: 40px 20px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+
+
+
 }
+.brand{
+  align-items: left;
+  gap: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 700;
+}
+.brand-logo{
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+
 
 .hero h1 {
   font-size: 36px;
@@ -150,3 +177,5 @@ footer {
     font-size: 28px;
   }
 }
+body{
+  background-color: #b8410e;}
